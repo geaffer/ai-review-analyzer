@@ -1,0 +1,9 @@
+streamlit
+pandas
+openpyxl
+plotly
+pyarrow
+transformers
+torch
+huggingface-hub
+scikit-learn

@@ -1,0 +1,101 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment variables
+.env
+.venv
+.env.test
+
+# Logs
+*.log
+
+# Project specific
+data/raw/
+data/temp/
+data/processed/*.parquet
+data/processed/*.csv
+data/processed/audit/
+models/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDEs
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Nested duplicate project folder
+ai-review-analyzer/
+
+# Raw and generated data
+data/raw/
+data/temp/
+data/processed/
+
+# Large or private data files
+data/*.xlsx
+data/*.xls
+data/*backup*
+data/*¹é¾÷*
+
+# Model/cache/temp
+models/
+__pycache__/
+.pytest_cache/
+*.log
+.env
+venv/
+.venv/
+.streamlit/secrets.toml
+
+# Dev/test/diagnostic scripts
+analyze_unclassified.py
+audit_results.py
+check_*.py
+debug_columns.py
+deep_diagnose*.py
+dump_lexicon.py
+find_exact_filename.py
+get_dongkook_inventory.py
+inspect_excel.py
+run_*.py
+search_excel.py
+test_*.py
+verify_*.py

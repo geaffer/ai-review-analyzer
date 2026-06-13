@@ -7,8 +7,8 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 class EnsembleAnalyzer:
-    def __init__(self):
-        self.matcher = LexiconMatcher()
+    def __init__(self, custom_lexicon=None):
+        self.matcher = LexiconMatcher(custom_lexicon=custom_lexicon)
         self.hf_analyzer = HFSentiment()
 
     def analyze_sentence(self, sentence: str) -> Dict[str, Any]:

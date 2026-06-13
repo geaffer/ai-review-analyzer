@@ -7,8 +7,8 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 class LexiconMatcher:
-    def __init__(self):
-        self.lexicon = load_lexicon()
+    def __init__(self, custom_lexicon=None):
+        self.lexicon = custom_lexicon if custom_lexicon is not None else load_lexicon()
         if not self.lexicon:
             logger.error("사전 데이터를 로드할 수 없어 분석을 진행할 수 없습니다.")
         

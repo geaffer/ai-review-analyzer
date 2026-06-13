@@ -14,9 +14,9 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 class BatchProcessor:
-    def __init__(self, chunk_size: int = CHUNK_SIZE):
+    def __init__(self, chunk_size: int = CHUNK_SIZE, custom_lexicon=None):
         self.chunk_size = chunk_size
-        self.analyzer = EnsembleAnalyzer()
+        self.analyzer = EnsembleAnalyzer(custom_lexicon=custom_lexicon)
         self.analysis_time = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
         
         for folder in [TEMP_DIR, PROCESSED_DIR]:
